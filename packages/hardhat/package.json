@@ -25,7 +25,12 @@
     "prettier:write": "prettier --write \"**/*.{js,json,md,sol,ts,yml}\" --ignore-path ../../.prettierignore",
     "lint": "pnpm lint:sol && pnpm lint:ts && pnpm prettier:check",
     "lint:sol": "solhint --max-warnings 0 \"contracts/**/*.sol\"",
-    "lint:ts": "eslint --ext .js,.ts . --ignore-path ../../.eslintignore"
+    "lint:ts": "eslint --ext .js,.ts . --ignore-path ../../.eslintignore",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "vitest": "^4.0.0",
+    "@vitest/coverage-v8": "^4.0.0"
   },
   "dependencies": {
     "encrypted-types": "^0.0.4",
