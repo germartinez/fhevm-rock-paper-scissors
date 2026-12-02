@@ -25,7 +25,13 @@
     "prettier:write": "prettier --write \"**/*.{js,json,md,sol,ts,yml}\" --ignore-path ../../.prettierignore",
     "lint": "pnpm lint:sol && pnpm lint:ts && pnpm prettier:check",
     "lint:sol": "solhint --max-warnings 0 \"contracts/**/*.sol\"",
-    "lint:ts": "eslint --ext .js,.ts . --ignore-path ../../.eslintignore"
+    "lint:ts": "eslint --ext .js,.ts . --ignore-path ../../.eslintignore",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^30.0.0",
+    "ts-jest": "^29.4.0",
+    "@types/jest": "^30.0.0"
   },
   "dependencies": {
     "encrypted-types": "^0.0.4",
